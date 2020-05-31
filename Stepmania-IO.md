@@ -1,6 +1,8 @@
 ```
+from reamber.sm.SMMapSetObject import SMMapSetObject
 sm = SMMapSetObject()
 sm.readFile("file.sm")
+sm.writeFile("fileOut.sm")
 ```
 That's it.
 
