@@ -1,7 +1,10 @@
 # Example
 ```
+from reamber.osu.OsuMapObject import OsuMapObject
+
 osu = OsuMapObject()
 osu.readFile("file.osu")
+osu.writeFile("fileOut.osu")
 ```
 
 That's it.
