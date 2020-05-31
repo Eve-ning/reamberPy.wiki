@@ -62,6 +62,9 @@ qua = OsuToQua.convert(osu)
 qua.writeFile("file.qua")
 ```
 
+# Annex
+These are FYI, if it doesn't make sense, it's normal.
+
 ## BEAT_ERROR_THRESHOLD
 📔 For your knowledge, don't change unless you know what is going on.
 
