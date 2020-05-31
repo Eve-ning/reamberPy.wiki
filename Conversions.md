@@ -1,4 +1,24 @@
-# StepMania to osu!
+# Quaver
+
+## To osu!
+```
+qua = QuaMapObject()
+qua.readFile("file.qua")
+osu = QuaToOsu.convert(qua)
+osu.writeFile("file.osu")
+```
+
+## To SM
+```
+qua = QuaMapObject()
+qua.readFile("file.qua")
+sm = QuaToSM.convert(qua)
+sm.writeFile("file.sm")
+```
+
+# StepMania
+
+## To osu!
 ```
 sm = SMMapSetObject()
 sm.readFile("file.sm")
@@ -10,7 +30,19 @@ for i, osuMap in enumerate(osuMapSet):
 
 ❗ I can guarantee the offset will be wrong, fix it manually
 
-# osu! to StepMania
+## To Quaver
+
+```
+sm = SMMapSetObject()
+sm.readFile("file.sm")
+quaMapSet = SMToOsu.convert(sm)
+for i, quaMap in enumerate(quaMapSet):
+    quaMap.writeFile(f"fileOut{i}.qua")
+```
+
+# osu!
+
+## To Stepmania
 ```
 osu = OsuMapObject()
 osu.readFile("file.osu")
@@ -20,6 +52,15 @@ sm.writeFile("file.sm", alignBpms=True) # Unless your map only has 1 BPM, always
 📝 Note that SM files are always mapsets, this conversion will result in multiple mapsets regardless
 
 ❗ I can guarantee the offset will be wrong, fix it manually
+
+## To Quaver
+
+```
+osu = OsuMapObject()
+osu.readFile("file.osu")
+qua = OsuToQua.convert(osu)
+qua.writeFile("file.qua")
+```
 
 ## BEAT_ERROR_THRESHOLD
 📔 For your knowledge, don't change unless you know what is going on.
