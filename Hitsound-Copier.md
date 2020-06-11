@@ -15,13 +15,11 @@ mFrom.readFile("hitsound.osu")
 mTo = OsuMapObj()
 mTo.readFile("hitsoundable.osu")
 
-mTo.resetAllSamples()
 mOut = hitSoundCopy(mFrom=mFrom, mTo=mTo)
 
 mOut.writeFile("fileOut.osu")
 
 ```
-
 ❗ Note that if you have excess amounts of default hitsounds (Clap, Finish, Whistle), the algorithm will drop them. You can find out which are dropped using the logging method.
 
 ✔️ If you have excess **named** samples (e.g. "clap.wav", "sub.wav"), the algorithm will push it as an event sample. This can also be found with the logger.
