@@ -1,3 +1,5 @@
+❗ This only works for `OsuMapObj`s
+
 # Example
 *you can import logging to get an event log on what happens during copying*
 ```
