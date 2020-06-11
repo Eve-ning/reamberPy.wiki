@@ -2,7 +2,7 @@
 
 ## To osu!
 ```
-qua = QuaMapObject()
+qua = QuaMapObj()
 qua.readFile("file.qua")
 osu = QuaToOsu.convert(qua)
 osu.writeFile("file.osu")
@@ -10,7 +10,7 @@ osu.writeFile("file.osu")
 
 ## To SM
 ```
-qua = QuaMapObject()
+qua = QuaMapObj()
 qua.readFile("file.qua")
 sm = QuaToSM.convert(qua)
 sm.writeFile("file.sm")
@@ -20,7 +20,7 @@ sm.writeFile("file.sm")
 
 ## To osu!
 ```
-sm = SMMapSetObject()
+sm = SMMapSetObj()
 sm.readFile("file.sm")
 osuMapSet = SMToOsu.convert(sm)
 for i, osuMap in enumerate(osuMapSet):
@@ -33,7 +33,7 @@ for i, osuMap in enumerate(osuMapSet):
 ## To Quaver
 
 ```
-sm = SMMapSetObject()
+sm = SMMapSetObj()
 sm.readFile("file.sm")
 quaMapSet = SMToOsu.convert(sm)
 for i, quaMap in enumerate(quaMapSet):
@@ -44,7 +44,7 @@ for i, quaMap in enumerate(quaMapSet):
 
 ## To Stepmania
 ```
-osu = OsuMapObject()
+osu = OsuMapObj()
 osu.readFile("file.osu")
 sm = OsuToSM.convert(osu)
 sm.writeFile("file.sm", alignBpms=True) # Unless your map only has 1 BPM, always use alignBpms = True
@@ -56,7 +56,7 @@ sm.writeFile("file.sm", alignBpms=True) # Unless your map only has 1 BPM, always
 ## To Quaver
 
 ```
-osu = OsuMapObject()
+osu = OsuMapObj()
 osu.readFile("file.osu")
 qua = OsuToQua.convert(osu)
 qua.writeFile("file.qua")
