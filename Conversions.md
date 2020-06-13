@@ -16,6 +16,32 @@ sm = QuaToSM.convert(qua)
 sm.writeFile("file.sm")
 ```
 
+# O2Jam
+
+## To osu!
+```
+o2j = O2JMapSetObj()
+o2j.readFile("file.ojn")
+osu = O2JToOsu.convert(o2j)
+osu.writeFile("file.osu")
+```
+
+## To Qua
+```
+o2j = O2JMapSetObj()
+o2j.readFile("file.ojn")
+qua = O2JToQua.convert(o2j)
+qua.writeFile("file.qua")
+```
+
+## To SM
+```
+o2j = O2JMapSetObj()
+o2j.readFile("file.ojn")
+sm = O2JToSM.convert(o2j)
+sm.writeFile("file.sm")
+```
+
 # StepMania
 
 ## To osu!
