@@ -1,3 +1,21 @@
+# 0.0.12
+Add PlayField
+
+# 0.0.11
+Add O2J ojn support
+
+# 0.0.10
+Overhaul structure
+- shorten class names
+- make implementations much easier
+- clarify class usages
+
+# 0.0.9
+Add piping/chaining functionality
+
+# 0.0.8
+Fix Quaver Loading Speed issues
+
 # 0.0.7
 Add Quaver Support
 - Haven't thoroughly tested it in-game though
